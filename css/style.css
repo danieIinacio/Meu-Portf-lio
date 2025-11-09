@@ -1,0 +1,159 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+font-family: "Lora", serif;
+font-optical-sizing: auto;
+font-weight: <weight>;
+font-style: normal;
+}
+
+body{
+    background-color: #047452;
+    height: 100vh;
+}
+
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+flex{
+    display: flex;
+}
+
+.btn-contato button{
+        padding: 10px 40px;
+        font-size: 18px;
+        font-weight: 600;  
+        background-color: rgb(231, 141, 6);
+        border: 0;  
+        border-radius: 30px;
+        cursor: pointer;
+        transition: .2s;
+}
+
+h2.titulo{
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+}
+
+h2.titulo span{
+    color: rgb(231, 141, 6);
+}   
+
+header{
+    padding: 40px 4%;
+}
+
+
+header > .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: rgb(2, 2, 2);
+    text-decoration: none;
+    display: inline-block;
+}
+
+header a:hover{
+    color: #f1f1ef; 
+    transform: scale(1.50);
+    transition: all 0.3s ease-in-out;
+}
+
+header nav ul{
+    list-style-type: none;
+    }
+
+    header nav ul li{
+        display: inline-block;
+        padding: 0 40px;
+
+    }
+
+    .btn-contato button:hover{
+        box-shadow: 0px 0px 8px lab(36.43% 5.59 -43.58);
+        transform: scale(1.05);
+    }
+
+o
+    /* ESTILO DO TOPO DO SITE */
+    section.topo-do-site{
+      padding: 40px 8%;
+
+    }
+
+    section.topo-do-site .flex{
+        align-items: center;
+        justify-content: center;
+        gap: 90px;
+    }
+    
+        .topo-do-site h1{
+            color: rgb(231, 141, 6);
+            font-size: 38px;
+            line-height: 40px;
+        }
+
+        .topo-do-site .txt-topo-site h1 span{
+            color: rgb(248, 246, 242);
+        }
+
+        .txt-topo-site p{
+            color: #fff;
+            margin: 40px 0;
+        }
+
+    .topo-do-site .img-topo-site img{
+           position: relative;
+           animation: flutuar 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes flutuar {
+            0%{
+                top: 0; 
+            }
+            100%{
+                top: 30px;
+            }
+        }
+        /* ESTILO DAS ESPECIALIDADES. */
+
+        section.especialidades{
+            padding: 40px 4%;
+        }
+
+        section.especialidades .flex{
+            gap: 60px;
+        }
+            .especialidades .especialidades-box{
+                color: #070101;
+                padding: 40px;
+                border-radius: 60px;
+                border: 2px solid rgba(31, 24, 2, 0.377);
+                margin-top: 45px;
+                transition: .2s;
+            }
+            
+            .especialidades .especialidades-box:haver{
+                transform: scale(1.05);
+                box-shadow: 0 0 8px #582508;
+
+            }
+
+              .especialidades .especialidades-box i{
+                font-size: 70px;
+                color: rgb(231, 141, 6);
+              }
+
+                .especialidades .especialidades-box h3{
+                    font-size: 28px;
+                    margin: 15px 0;
+                }
