@@ -86,7 +86,7 @@ header nav ul{
 o
     /* ESTILO DO TOPO DO SITE */
     section.topo-do-site{
-      padding: 40px 8%;
+    padding: 40px 8%;
 
     }
 
@@ -112,8 +112,8 @@ o
         }
 
     .topo-do-site .img-topo-site img{
-           position: relative;
-           animation: flutuar 3s ease-in-out infinite alternate;
+        position: relative;
+        animation: flutuar 3s ease-in-out infinite alternate;
         }
 
         @keyframes flutuar {
@@ -148,10 +148,10 @@ o
 
             }
 
-              .especialidades .especialidades-box i{
+            .especialidades .especialidades-box i{
                 font-size: 70px;
                 color: rgb(231, 141, 6);
-              }
+        }
 
                 .especialidades .especialidades-box h3{
                     font-size: 28px;
